@@ -1,9 +1,9 @@
 {
-  "name": "couple-ludo",
+  "name": "christmas-night",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Couple Ludo · 成人情侣情趣飞行棋",
+  "description": "Merry Christmas · 极光星空下的圣诞互动 H5",
   "scripts": {
     "dev": "vite",
     "build": "vue-tsc -b && vite build",
